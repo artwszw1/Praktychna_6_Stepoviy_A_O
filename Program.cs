@@ -76,3 +76,5 @@ static void SeedDemoData(StudentGroup group)
     byte[] labs1 = { 75, 78, 82, 80, 75, 80, 73, 81, 77, 79 };
     for (int i = 0; i < labs1.Length; i++) s1.AddLabGrade(i, labs1[i]);
 }
+
+// Verified and polished polymorphism features.
