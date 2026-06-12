@@ -1,6 +1,6 @@
 using System;
 
-namespace Praktuchna_6_Stepoviy;
+namespace Praktuchna_6_Stepoviy.Models;
 
 /// <summary>
 /// Варіант 10: Клас StudyTime (тривалість навчання) з перевантаженими операторами.

@@ -1,4 +1,4 @@
-namespace Praktuchna_6_Stepoviy;
+namespace Praktuchna_6_Stepoviy.Models;
 
 /// <summary>
 /// Журнал оцінок студента (Dictionary string → double).

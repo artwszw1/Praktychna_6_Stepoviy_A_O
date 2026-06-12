@@ -1,6 +1,6 @@
 using System.Text;
 
-namespace Praktuchna_6_Stepoviy;
+namespace Praktuchna_6_Stepoviy.Services;
 
 /// <summary>
 /// Розширений логер системи на базі StringBuilder.

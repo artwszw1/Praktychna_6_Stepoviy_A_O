@@ -1,7 +1,9 @@
 using System.Diagnostics;
 using System.Text;
 
-namespace Praktuchna_6_Stepoviy;
+using Praktuchna_6_Stepoviy.Models;
+
+namespace Praktuchna_6_Stepoviy.Services;
 
 /// <summary>
 /// Клас для обробки тексту — усі обов'язкові методи ПР №3.

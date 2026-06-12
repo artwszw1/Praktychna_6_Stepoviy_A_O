@@ -3,7 +3,9 @@ using System.Text;
 using System.Linq;
 using System.Collections.Generic;
 
-namespace Praktuchna_6_Stepoviy;
+using Praktuchna_6_Stepoviy.Models;
+
+namespace Praktuchna_6_Stepoviy.Services;
 
 /// <summary>
 /// Варіант 10 — Аналізатор частоти слів.

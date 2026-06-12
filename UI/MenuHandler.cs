@@ -4,7 +4,11 @@ using System.Linq;
 using System.Collections.Generic;
 using System.IO;
 
-namespace Praktuchna_6_Stepoviy;
+using Praktuchna_6_Stepoviy.Models;
+using Praktuchna_6_Stepoviy.Services;
+using Praktuchna_6_Stepoviy.Shapes;
+
+namespace Praktuchna_6_Stepoviy.UI;
 
 /// <summary>
 /// Консольне меню ПР №6 — Поліморфізм та інтерфейси.

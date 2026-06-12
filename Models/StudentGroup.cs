@@ -5,8 +5,9 @@ using System.Text.Json.Serialization;
 using System.Linq;
 using System.Collections.Generic;
 using System.IO;
+using Praktuchna_6_Stepoviy.Shapes;
 
-namespace Praktuchna_6_Stepoviy;
+namespace Praktuchna_6_Stepoviy.Models;
 
 internal class MemberDto
 {

@@ -1,6 +1,6 @@
 using System;
 
-namespace Praktuchna_6_Stepoviy;
+namespace Praktuchna_6_Stepoviy.Models;
 
 /// <summary>
 /// Клас тривимірного вектора (X, Y, Z) з перевантаженими операторами.

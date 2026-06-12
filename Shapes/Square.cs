@@ -1,6 +1,6 @@
 using System;
 
-namespace Praktuchna_6_Stepoviy;
+namespace Praktuchna_6_Stepoviy.Shapes;
 
 public class Square : Rectangle
 {

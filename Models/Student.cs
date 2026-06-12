@@ -4,8 +4,9 @@ using System.Diagnostics.CodeAnalysis;
 using System.Text;
 using System.Text.RegularExpressions;
 using System.Text.Json.Serialization;
+using Praktuchna_6_Stepoviy.Shapes;
 
-namespace Praktuchna_6_Stepoviy;
+namespace Praktuchna_6_Stepoviy.Models;
 
 /// <summary>
 /// Статус студента.
